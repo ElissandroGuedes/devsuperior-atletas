@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "CourseCSharp": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
